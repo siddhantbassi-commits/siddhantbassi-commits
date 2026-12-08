@@ -52,9 +52,9 @@ These are my 12 project repositories, covering AI applications and supporting bu
 | **PitchPrep** | Investor research, meeting briefs and fundraising preparation. | [App](https://pitchprep-three.vercel.app) · [Code](https://github.com/siddhantbassi-commits/pitchprep) |
 | **Sprinto Outbound** | Company discovery, qualification, contact research and approval-based outreach. | [App](https://sprinto-outbound-eight.vercel.app) · [Code](https://github.com/siddhantbassi-commits/sprinto-outbound) |
 | **Basil & Brass / Curtain Call** | Guest invitations, reply interpretation, reminders, seating and final headcounts. | [App](https://curtain-call.vercel.app) · [Code](https://github.com/siddhantbassi-commits/basilandbrassevents) |
-| **Freshroots Ops** | Demand planning, exception alerts, distributor service tracking and read-only AI questions over operations data; people approve orders. | [App — invitation required](https://freshroots-ops.vercel.app) · [Public trust page](https://freshroots-ops.vercel.app/trust) · Private code |
+| **Freshroots Ops** | Demand planning, exception alerts, distributor service tracking and read-only AI questions over operations data; people approve orders. | [Public demo](https://freshroots-ops.vercel.app/demo) · [Public trust page](https://freshroots-ops.vercel.app/trust) · Private code |
 | **Aangan Studio Voice Agent** | Inbound voice workflow for lead qualification, consultation scheduling, CRM updates and designer handoffs with response tracking. | [Dashboard — access may be required](https://aangan-voice-agent-sigma.vercel.app) · Private code |
-| **Kargo Hiring Dashboard** | CV extraction with personal-data redaction before AI scoring, PM/SPM rubric comparison, interview briefs and editable emails for human review. | [App — sign-in required](https://kargo-hiring-dashboard-ochre.vercel.app) · [Code](https://github.com/siddhantbassi-commits/kargo-hiring-dashboard) |
+| **Kargo Hiring Dashboard** | CV extraction with personal-data redaction before AI scoring, PM/SPM rubric comparison, interview briefs and editable emails for human review. | [Public demo](https://kargo-hiring-dashboard-ochre.vercel.app/demo) · [Code](https://github.com/siddhantbassi-commits/kargo-hiring-dashboard) |
 | **Skinstinct Content Engine** | A Telegram workflow that screens notes, finds a relevant news angle and drafts LinkedIn posts in a defined voice for approval. | [Service page](https://skinstinct-content-engine.vercel.app) · [Code and setup](https://github.com/siddhantbassi-commits/skinstinct-content-engine) · Telegram workflow |
 | **Clearway** | Conversational shipment booking and bulk-file checks for the UK, Germany, France and Netherlands; Gemini extracts details and fixed rules validate them. Co-built with John Ilango. | [App](https://clearway-nu.vercel.app) · Private code |
 | **TripSync** | Collects group travel preferences, ranks options using transparent rules, explains trade-offs with AI and lets the group vote. Travel prices are indicative estimates. | [App](https://tripsync-xi-seven.vercel.app) · Private code |
@@ -64,7 +64,8 @@ These are my 12 project repositories, covering AI applications and supporting bu
 ### Access notes
 
 - Public code links open directly on GitHub. Private repositories are represented here by a description and a demo link where available.
-- Freshroots and Kargo require access; Aangan is a voice-agent dashboard rather than a browser-based call simulator.
+- Freshroots and Kargo offer public demos with fictional sample records. Demo changes stay in the browser tab and reset on refresh; operational workspaces and real records still require sign-in. Kargo uses preset AI scores and briefs, real redaction and score arithmetic, and simulated email delivery. Freshroots runs the real planning rules on invented inventory.
+- Aangan is a voice-agent dashboard rather than a browser-based call simulator.
 - Skinstinct runs through Telegram, so its public repository is the entry point for reviewing the workflow.
 - Demo availability and usage limits can change. An app opening successfully does not mean every external integration is available.
 
